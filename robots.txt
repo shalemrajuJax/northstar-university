@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shalemrajujax.github.io/northstar-university/sitemap.xml
