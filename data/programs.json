@@ -1,6 +1,6 @@
 {
   "university": "Northstar University",
-  "lastReviewed": "2026-12-17",
+  "lastReviewed": "2026-12-18",
   "programs": [
     {
       "id": "bs-computer-science",
@@ -34,6 +34,17 @@
       "summary": "Human behavior, research methods, cognitive science, social psychology and developmental psychology.",
       "careers": "Research, human services, education and graduate study.",
       "requirements": "Completed application and secondary-school transcript, plus any program-specific documents listed by the admissions office."
+    },
+    {
+      "id": "bs-agriculture",
+      "name": "Bachelor of Science in Agriculture",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "format": "On campus",
+      "tuition": "$22,000 per academic year",
+      "summary": "Crop and soil science, animal science, sustainable farming, agricultural economics, agribusiness and precision agriculture.",
+      "careers": "Farm and ranch management, agribusiness, agronomy, food production and environmental consultancy.",
+      "requirements": "Completed application and secondary-school transcript. Biology or chemistry is recommended, not mandatory."
     },
     {
       "id": "mba",
