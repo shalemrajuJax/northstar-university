@@ -1,0 +1,95 @@
+{
+  "university": "Northstar University",
+  "lastReviewed": "2026-12-18",
+  "programs": [
+    {
+      "id": "bs-computer-science",
+      "name": "Bachelor of Science in Computer Science",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "format": "On campus",
+      "tuition": "$24,000 per academic year",
+      "summary": "Programming, algorithms, databases, software engineering, cloud computing and artificial intelligence.",
+      "careers": "Software development, data engineering, cloud engineering and cybersecurity.",
+      "requirements": "Completed application and secondary-school transcript. Mathematics and introductory computing experience are recommended, not mandatory."
+    },
+    {
+      "id": "bba-business-administration",
+      "name": "Bachelor of Business Administration",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "format": "On campus and hybrid sections",
+      "tuition": "$23,000 per academic year",
+      "summary": "Accounting, marketing, management, business analytics, finance and entrepreneurship.",
+      "careers": "Management, marketing, finance, analytics and starting a business.",
+      "requirements": "Completed application and secondary-school transcript, plus any program-specific documents listed by the admissions office."
+    },
+    {
+      "id": "ba-psychology",
+      "name": "Bachelor of Arts in Psychology",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "format": "On campus",
+      "tuition": "Contact the admissions office",
+      "summary": "Human behavior, research methods, cognitive science, social psychology and developmental psychology.",
+      "careers": "Research, human services, education and graduate study.",
+      "requirements": "Completed application and secondary-school transcript, plus any program-specific documents listed by the admissions office."
+    },
+    {
+      "id": "bs-agriculture",
+      "name": "Bachelor of Science in Agriculture",
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "format": "On campus",
+      "tuition": "$22,000 per academic year",
+      "summary": "Crop and soil science, animal science, sustainable farming, agricultural economics, agribusiness and precision agriculture.",
+      "careers": "Farm and ranch management, agribusiness, agronomy, food production and environmental consultancy.",
+      "requirements": "Completed application and secondary-school transcript. Biology or chemistry is recommended, not mandatory."
+    },
+    {
+      "id": "mba",
+      "name": "Master of Business Administration",
+      "level": "Graduate",
+      "duration": "2 years part time",
+      "format": "Evening and hybrid",
+      "tuition": "$32,000 total program tuition",
+      "summary": "Leadership, strategy, finance, operations, marketing and business analytics.",
+      "careers": "Leadership roles in business, operations and strategy.",
+      "requirements": "Completed graduate application, undergraduate transcript, and professional or academic background information. A resume may be requested."
+    },
+    {
+      "id": "ms-data-science",
+      "name": "Master of Data Science",
+      "level": "Graduate",
+      "duration": "18 months full time",
+      "format": "Hybrid",
+      "tuition": "$28,000 total program tuition",
+      "summary": "Statistics, machine learning, data engineering, visualization and applied analytics.",
+      "careers": "Data science, machine learning, analytics and data engineering.",
+      "requirements": "Completed graduate application and undergraduate transcript. Quantitative preparation may be expected; ask the admissions team whether a specific prior course satisfies a prerequisite."
+    }
+  ],
+  "terms": [
+    {
+      "term": "Fall 2027",
+      "applicationOpens": "2027-01-15",
+      "priorityDeadline": "2027-05-15",
+      "finalDeadline": "2027-07-15",
+      "termBegins": "2027-08-25"
+    },
+    {
+      "term": "Spring 2028",
+      "applicationOpens": "2027-09-01",
+      "priorityDeadline": "2027-11-01",
+      "finalDeadline": "2027-12-15",
+      "termBegins": "2028-01-10"
+    },
+    {
+      "term": "Summer 2028",
+      "applicationOpens": "2028-01-15",
+      "priorityDeadline": "2028-03-15",
+      "finalDeadline": "2028-05-01",
+      "termBegins": "2028-06-05"
+    }
+  ]
+}
